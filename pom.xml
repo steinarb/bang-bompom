@@ -36,7 +36,7 @@ limitations under the License.
         <bang-bom.version>${revision}</bang-bom.version>
         <maven.bundle.plugin.version>6.2.0</maven.bundle.plugin.version>
         <karaf.version>4.5.1</karaf.version>
-        <mockrunner.version>2.0.7</mockrunner.version>
+        <mockrunner.version>3.0.0</mockrunner.version>
         <mockito.version>5.25.0</mockito.version>
         <assertj.version>3.27.7</assertj.version>
         <assertj-db.version>3.0.2</assertj-db.version>
