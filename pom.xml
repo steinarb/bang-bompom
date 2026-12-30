@@ -53,6 +53,13 @@ limitations under the License.
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
+    <repositories>
+        <repository>
+            <id>bang-priv-no</id>
+            <url>https://maven.bang.priv.no/repository/</url>
+        </repository>
+    </repositories>
+
     <build>
         <pluginManagement>
             <plugins>
